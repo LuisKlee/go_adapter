@@ -1,0 +1,32 @@
+{
+  "name": "go_adapter",
+  "version": "0.1.0",
+  "description": "Go Bridge 适配器插件（通过 HTTP 与 Go 服务桥接）",
+  "author": "luiklee",
+  "dependencies": {
+    "plugins": [],
+    "components": []
+  },
+  "include": [
+    {
+      "component_type": "adapter",
+      "component_name": "go_bridge_adapter",
+      "dependencies": [],
+      "enabled": true
+    }
+  ],
+  "entry_point": "plugin.py",
+  "min_core_version": "1.0.0",
+  "python_dependencies": [
+    "httpx>=0.27.0"
+  ],
+  "dependencies_required": true,
+  "categories": [
+    "tool"
+  ],
+  "tags": [
+    "adapter",
+    "bridge",
+    "go"
+  ]
+}
